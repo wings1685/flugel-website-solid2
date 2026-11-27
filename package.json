@@ -14,7 +14,7 @@
   "devDependencies": {
     "@rollup/plugin-yaml": "^5.0.0",
     "@solidjs/diagnostics": "^2.0.4",
-    "@solidjs/testing-library": "^0.8.10",
+    "@solidjs/testing-library": "^1.0.0-rc.2",
     "@solidjs/vite-plugin": "^3.0.1",
     "@testing-library/jest-dom": "^7.0.0",
     "eslint-plugin-solid": "~0.18.0",
