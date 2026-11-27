@@ -1,4 +1,4 @@
-import { createMemo } from "solid-js";
+import { createMemo, isPending, Show } from "solid-js";
 import { query } from "@solidjs/router";
 import { getHighlightedCode } from "./_models/usePage";
 import { codes as codesDeepGuard } from "./_models/codeDeepGuard";
@@ -36,7 +36,8 @@ export const route = {
 } satisfies RouteDefinition;
 
 export default function Page() {
-	const data = createMemo(() => getShiki());
+	const data = createMemo(async () => await getShiki());
+	const isShikiLoading = createMemo(() => isPending(data));
 
 	return (
 		<main>
@@ -49,9 +50,11 @@ export default function Page() {
 						以下は、本サイト内でのソースの一例をご案内します。
 					</Paragraph>
 				</Box>
-				<DeepGuard types={ data().deepGuard.types } glass={ data().deepGuard.glass } />
-				<Props icon={ data().props.icon } pageTitle={ data().props.pageTitle } types={ data().props.types } group={ data().props.group } />
-				<Exclude glass={ data().exclude.glass } />
+				<Show when={ !isShikiLoading() } fallback={ <p>Loading...</p> }>
+					<DeepGuard types={ data().deepGuard.types } glass={ data().deepGuard.glass } />
+					<Props icon={ data().props.icon } pageTitle={ data().props.pageTitle } types={ data().props.types } group={ data().props.group } />
+					<Exclude glass={ data().exclude.glass } />
+				</Show>
 			</Glass>
 		</main>
 	);
