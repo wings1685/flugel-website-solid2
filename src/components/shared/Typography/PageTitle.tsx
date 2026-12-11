@@ -1,11 +1,10 @@
 import { Icon } from "../Utils";
-import type { DeepGuard } from "@/_global/types/types";
-import type { HAttributes } from "@/_global/types/components";
 import type { ComponentProps } from "solid-js";
+import type { DeepGuard, DomAttributes } from "@/_global/types/types";
 import "./PageTitle.sass";
 
 type IconProps = Pick<ComponentProps<typeof Icon>, 'type'>;
-type Props = HAttributes & {
+type Props = DomAttributes['h'] & {
 	icon: IconProps['type'];
 };
 

@@ -3,8 +3,13 @@ export const codes = {
 type Props = {
   mini?: boolean;
   isDark?: boolean;
-} & ( | AsDiv | AsSection | ( AsLink & {
+} & ((DomAttributes['div'] & {
+  as: 'div';
+}) | (DomAttributes['section'] & {
+  as?: 'section';
+}) | (DomAttributes['a'] & {
+  as: 'a';
   href: string;
   icon?: IconProps['type'];
-}) );`
+}));`
 } as const;

@@ -16,23 +16,34 @@ export default function Icon(props: DeepGuard<Props>) {
     &lt;i class={ \`icon fa-solid fa-\${icons[props.type]}\` }&gt;&lt;/i&gt;
   )
 }`,
+	types: `import type { JSX } from "@solidjs/web";
+
+export type DomAttributes = {
+  div: JSX.IntrinsicElements['div'];
+  section: JSX.IntrinsicElements['section'];
+  a: JSX.IntrinsicElements['a'];
+  h: JSX.IntrinsicElements['h1'];
+  p: JSX.IntrinsicElements['p'];
+  ul: JSX.IntrinsicElements['ul'];
+};
+
+export type Sizes = 'small' | 'medium' | 'large' | 'extrasmall' | 'extralarge' | 'none';
+export type Directions = 'left' | 'center' | 'right' | 'justify';`,
+	group: `type Props = DomAttributes['div'] & {
+  direction?: Directions;
+  marginSize?: Extract<Sizes, 'small' | 'medium' | 'large' | 'none'>;
+}`,
 	pageTitle: `type IconProps = Pick<ComponentProps<typeof Icon>, 'type'>;
-type Props = HAttributes & {
+type Props = DomAttributes['h'] & {
   icon: IconProps['type'];
 };
 
 export default function PageTitle(props: DeepGuard<Props>) {
   return (
-    &lt;h1 class="page_title"&lt;
-      &lt;Icon type={ props.icon } /&lt;
-      &lt;span&lt;{ props.children }&lt;/span&lt;
-    &lt;/h1&lt;
+    &lt;h1 class="page_title"&gt;
+      &lt;Icon type={ props.icon } /&gt;
+      &lt;span&lt;{ props.children }&lt;/span&gt;
+    &lt;/h1&gt;
   )
-}`,
-	types: `export type Directions = 'left' | 'center' | 'right' | 'justify';
-export type Sizes = 'small' | 'medium' | 'large' | 'extrasmall' | 'extralarge' | 'none';`,
-	group: `type Props = DivAttributes & {
-  direction?: Directions;
-  marginSize?: Extract<Sizes, 'small' | 'medium' | 'large' | 'none'>;
 }`
 } as const;

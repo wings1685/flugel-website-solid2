@@ -52,7 +52,7 @@ export default function Page() {
 				</Box>
 				<Show when={ !isShikiLoading() } fallback={ <p>Loading...</p> }>
 					<DeepGuard types={ data().deepGuard.types } glass={ data().deepGuard.glass } />
-					<Props icon={ data().props.icon } pageTitle={ data().props.pageTitle } types={ data().props.types } group={ data().props.group } />
+					<Props icon={ data().props.icon } types={ data().props.types } pageTitle={ data().props.pageTitle } group={ data().props.group } />
 					<Exclude glass={ data().exclude.glass } />
 				</Show>
 			</Glass>
