@@ -23,14 +23,7 @@ SolidStart で構築した自分自身の屋号サイトを Solid 2 へ移行し
 - ルーティングファイルは極限まで薄く、本体は components/ に配置
 - Meta を起点から現在ページまで生成
 - Shiki の色付けコードをビルド時に埋め込み
-
-## Related Articles
-
-- [同一サイトの 9 フレームワークパターンでのリプレイス祭](https://wings.hatenablog.com/entry/replaceFestival)
-- [Astro 上の Solid / Svelte / Vue にグローバルストアを持たせたい](https://wings.hatenablog.com/entry/AstroGlobalStores)
-- [JS フレームワークにおいてフォルダ構成の思想](https://wings.hatenablog.com/entry/FolderIdea)
-- [Meta 生成機構祭](https://wings.hatenablog.com/entry/metaFestival)
-- [SolidStart を Solid 2 へ移行探訪記](https://wings.hatenablog.com/entry/journeyToSolid2)
+- Performance タブで、トップアクセス・リンク遷移・戻る進む遷移の LCP を計測
 
 ## Replaced Festival Repositories
 
@@ -43,6 +36,15 @@ SolidStart 版の屋号サイトを題材として、各フレームワークへ
 - [Nuxt 版](https://github.com/wings1685/flugel-website-nuxt)
 - [Astro + Solid / Svelte / Vue 版](https://github.com/wings1685/flugel-website-astro)
 - [Astro + React 版](https://github.com/wings1685/flugel-website-astro-react)
+
+## Related Articles
+
+- [同一サイトの 9 フレームワークパターンでのリプレイス祭](https://wings.hatenablog.com/entry/replaceFestival)
+- [Astro 上の Solid / Svelte / Vue にグローバルストアを持たせたい](https://wings.hatenablog.com/entry/AstroGlobalStores)
+- [JS フレームワークにおいてフォルダ構成の思想](https://wings.hatenablog.com/entry/FolderIdea)
+- [Meta 生成機構祭](https://wings.hatenablog.com/entry/metaFestival)
+- [SolidStart を Solid 2 へ移行探訪記](https://wings.hatenablog.com/entry/journeyToSolid2)
+- [Astro の MPA / SPA で Performance タブでの数値に差は出るだろうか](https://wings.hatenablog.com/entry/AstroMPAvSPA)
 
 ## Folder Map
 
