@@ -12,7 +12,7 @@ const icons = {
 } as const;
 export type Icons = keyof typeof icons;
 
-export type Props = {
+type Props = {
 	type: Icons;
 }
 
