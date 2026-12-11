@@ -8,7 +8,7 @@ SolidStart で構築した自分自身の屋号サイトを Solid 2 へ移行し
 
 ## Tech Stack
 
-- Solid 2.0.0-rc.10 (SSG)
+- Solid 2.0.4 (SSG)
 - TypeScript
 - Sass
 - ky
