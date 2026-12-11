@@ -8,9 +8,7 @@ import "./Nav.sass";
 export default function Nav() {
 	const { selectedMonth, setSelectedMonth } = useStore('selectedMonth');
 
-	const handleClick = (e: Event, key: Months) => {
-		e.preventDefault();
-
+	const handleClick = (key: Months) => {
 		if (selectedMonth()) return;
 
 		setSelectedMonth(key);
@@ -20,7 +18,7 @@ export default function Nav() {
 		<nav class="wrapper">
 			<For each={ Object.entries(monthData) }>
 				{([key, name]) => (
-					<Glass mini isDark class="btn_glass" onClick={ (e: Event) => handleClick(e, key) } data-testid="btnNav">{ name }</Glass>
+					<Glass mini isDark class="btn_glass" onClick={ () => handleClick(key) } data-testid="btnNav">{ name }</Glass>
 				)}
 			</For>
 		</nav>
