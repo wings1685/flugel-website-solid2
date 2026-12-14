@@ -1,4 +1,6 @@
 import { HydrationScript } from "@solidjs/web";
+import { Snippet } from "./components/ssr";
+import WithComments from "@/_global/snippets/withComments.html?raw";
 import type { ParentProps } from "solid-js";
 
 export default function Document(props: ParentProps) {
@@ -13,6 +15,7 @@ export default function Document(props: ParentProps) {
 				<link rel="preconnect" href="https://fonts.googleapis.com" />
 				<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
 				<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+2:wght@400&display=swap" />
+				<Snippet rawHtml={ WithComments } />
 				<HydrationScript />
 			</head>
 			<body>{ props.children }</body>
