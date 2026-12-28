@@ -21,7 +21,7 @@ export default defineConfig({
 		nitro({
 			static: true,
 			prerender: {
-				routes: ["/", "/404"],
+				routes: ["/", "/archives", "/types", "/404"],
 			},
 		}),
 		yaml(),

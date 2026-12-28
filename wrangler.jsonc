@@ -1,6 +1,6 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "flugel.biz",
+  "name": "flugel",
   "compatibility_date": "2026-12-28",
   "assets": {
     "directory": "./.output/public",
