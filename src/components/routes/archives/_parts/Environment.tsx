@@ -32,7 +32,7 @@ export default function Environment() {
 			<Box>
 				<Paragraph>
 					主に以下の言語・ツールを使用しております。<br />
-					（本ウェブサイトは Solid 2 Start Mode + TypeScript + Sass + Vite）
+					（本ウェブサイトは Solid 2 Start Mode + TypeScript + Sass + Vite + Cloudflare）
 				</Paragraph>
 				<HorizontalList class="monospace">
 					<For each={ stacks } keyed={ false }>
