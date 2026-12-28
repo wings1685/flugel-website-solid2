@@ -24,7 +24,8 @@
     "sass-embedded": "^1.108.2",
     "typescript": "^5.9.2",
     "vite": "^8.1.5",
-    "vitest": "^5.0.0"
+    "vitest": "^5.0.0",
+    "wrangler": "^4.177.0"
   },
   "dependencies": {
     "@solidjs/meta": "^2.0.0",
